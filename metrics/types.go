@@ -1,6 +1,6 @@
 package metrics
 
-import "github.com/lucas-clemente/quic-go/logging"
+import "github.com/Rika486/quic-go-fec/logging"
 
 type perspective logging.Perspective
 

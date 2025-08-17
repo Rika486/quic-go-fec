@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/lucas-clemente/quic-go"
+	"github.com/Rika486/quic-go-fec"
 )
 
 // The body of a http.Request or http.Response.

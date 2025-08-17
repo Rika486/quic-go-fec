@@ -5,10 +5,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/lucas-clemente/quic-go/internal/ackhandler"
-	"github.com/lucas-clemente/quic-go/internal/flowcontrol"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/wire"
+	"github.com/Rika486/quic-go-fec/internal/ackhandler"
+	"github.com/Rika486/quic-go-fec/internal/flowcontrol"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/wire"
 )
 
 // The streamSender is notified by the stream about various events.

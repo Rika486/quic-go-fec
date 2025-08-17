@@ -3,12 +3,12 @@ package congestion
 import (
 	"time"
 
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/logging"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/logging"
 
 	// rQUIC {
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 	// } rQUIC
 )
 

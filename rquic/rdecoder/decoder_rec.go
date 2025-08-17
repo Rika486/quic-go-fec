@@ -1,6 +1,6 @@
 package rdecoder
 
-import "github.com/lucas-clemente/quic-go/rquic/rLogger"
+import "github.com/Rika486/quic-go-fec/rquic/rLogger"
 
 func (d *Decoder) Recover() {
 	numRows := len(d.pktsCod)

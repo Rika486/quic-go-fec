@@ -3,7 +3,7 @@ package quic
 import (
 	"errors"
 
-	"github.com/lucas-clemente/quic-go/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
 )
 
 // Clone clones a Config

@@ -4,8 +4,8 @@ import (
 	"math"
 	"time"
 
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/utils"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/utils"
 )
 
 // This cubic implementation is based on the one found in Chromiums's QUIC

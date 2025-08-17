@@ -5,7 +5,7 @@ import (
 	"crypto/rand"
 	mrand "math/rand"
 
-	"github.com/lucas-clemente/quic-go/internal/qtls"
+	"github.com/Rika486/quic-go-fec/internal/qtls"
 
 	. "github.com/onsi/ginkgo"
 	. "github.com/onsi/gomega"

@@ -13,7 +13,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/lucas-clemente/quic-go"
+	"github.com/Rika486/quic-go-fec"
 )
 
 const h09alpn = "hq-29"

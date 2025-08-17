@@ -1,10 +1,10 @@
 package ackhandler
 
 import (
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/logging"
-	"github.com/lucas-clemente/quic-go/quictrace"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/logging"
+	"github.com/Rika486/quic-go-fec/quictrace"
 )
 
 // NewAckHandler creates a new SentPacketHandler and a new ReceivedPacketHandler

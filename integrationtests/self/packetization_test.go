@@ -7,8 +7,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/lucas-clemente/quic-go"
-	quicproxy "github.com/lucas-clemente/quic-go/integrationtests/tools/proxy"
+	"github.com/Rika486/quic-go-fec"
+	quicproxy "github.com/Rika486/quic-go-fec/integrationtests/tools/proxy"
 
 	. "github.com/onsi/ginkgo"
 	. "github.com/onsi/gomega"

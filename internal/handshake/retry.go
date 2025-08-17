@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/lucas-clemente/quic-go/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
 )
 
 var retryAEAD cipher.AEAD

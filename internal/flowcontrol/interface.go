@@ -1,6 +1,6 @@
 package flowcontrol
 
-import "github.com/lucas-clemente/quic-go/internal/protocol"
+import "github.com/Rika486/quic-go-fec/internal/protocol"
 
 type flowController interface {
 	// for sending

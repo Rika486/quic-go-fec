@@ -5,13 +5,13 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/lucas-clemente/quic-go/internal/congestion"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/qerr"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/internal/wire"
-	"github.com/lucas-clemente/quic-go/logging"
-	"github.com/lucas-clemente/quic-go/quictrace"
+	"github.com/Rika486/quic-go-fec/internal/congestion"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/qerr"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/internal/wire"
+	"github.com/Rika486/quic-go-fec/logging"
+	"github.com/Rika486/quic-go-fec/quictrace"
 )
 
 const (

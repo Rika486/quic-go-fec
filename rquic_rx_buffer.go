@@ -5,11 +5,11 @@ package quic
 import (
 	"fmt"
 	"time"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/internal/wire"
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/internal/wire"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 )
 
 const buffPacketThreshold uint8 = 3 // Same as packetThreshold

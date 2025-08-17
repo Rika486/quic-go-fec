@@ -11,8 +11,8 @@ import (
 	"time"
 	"sync"
 	"strings"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
 )
 
 const TimeHuman = "2006/01/02-15:04:05.000000000"

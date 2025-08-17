@@ -9,7 +9,7 @@ import (
 
 	"golang.org/x/crypto/chacha20"
 
-	"github.com/lucas-clemente/quic-go/internal/qtls"
+	"github.com/Rika486/quic-go-fec/internal/qtls"
 )
 
 type headerProtector interface {

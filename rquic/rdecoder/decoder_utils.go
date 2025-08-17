@@ -1,8 +1,8 @@
 package rdecoder
 
 import (
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 )
 
 func (d *Decoder) offset() int { return 1 /*1st byte*/ + d.lenDCID }

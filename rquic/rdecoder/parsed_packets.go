@@ -1,10 +1,10 @@
 package rdecoder
 
 import (
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/gf"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/gf"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 )
 
 type parsedSrc struct {

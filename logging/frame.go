@@ -1,6 +1,6 @@
 package logging
 
-import "github.com/lucas-clemente/quic-go/internal/wire"
+import "github.com/Rika486/quic-go-fec/internal/wire"
 
 // A Frame is a QUIC frame
 type Frame interface{}

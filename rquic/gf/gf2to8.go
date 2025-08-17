@@ -1,7 +1,7 @@
 package gf
 //package main
 
-import "github.com/lucas-clemente/quic-go/rquic/rLogger"
+import "github.com/Rika486/quic-go-fec/rquic/rLogger"
 
 var galois_log = []uint16 {
     0,  0,  1, 25,  2, 50, 26,198,  3,223, 51,238, 27,104,199, 75,

@@ -12,20 +12,20 @@ import (
 	"sync"
 	"time"
 
-	"github.com/lucas-clemente/quic-go/internal/ackhandler"
-	"github.com/lucas-clemente/quic-go/internal/flowcontrol"
-	"github.com/lucas-clemente/quic-go/internal/handshake"
-	"github.com/lucas-clemente/quic-go/internal/logutils"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/internal/qerr"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/internal/wire"
-	"github.com/lucas-clemente/quic-go/logging"
-	"github.com/lucas-clemente/quic-go/quictrace"
+	"github.com/Rika486/quic-go-fec/internal/ackhandler"
+	"github.com/Rika486/quic-go-fec/internal/flowcontrol"
+	"github.com/Rika486/quic-go-fec/internal/handshake"
+	"github.com/Rika486/quic-go-fec/internal/logutils"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/qerr"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/internal/wire"
+	"github.com/Rika486/quic-go-fec/logging"
+	"github.com/Rika486/quic-go-fec/quictrace"
 	// rQUIC {
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/rdecoder"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/rdecoder"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 	// } rQUIC
 )
 

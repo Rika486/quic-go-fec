@@ -2,12 +2,12 @@ package quic
 
 import (
 	"bytes"
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/schemes"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/rquic/rencoder"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/schemes"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/rquic/rencoder"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 	"time"
 )
 

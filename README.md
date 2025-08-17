@@ -8,13 +8,13 @@ An experimental version of QUIC enhanced with FEC.
 
 This project started as a collaboration between University of Cantabria and Simula Research Laboratory. Since then more institutions have been involved: Ikerlan Technology Research Centre and University of Oslo.
 
-The code on this branch is under development. If you want to see the code used for [IFIP Networking 2019](https://www.researchgate.net/publication/332802775_Poster_rQUIC_Integrating_FEC_with_QUIC_for_Robust_Wireless_Communications) and [IEEE GLOBECOM 2019](https://www.researchgate.net/publication/335096281_rQUIC_Integrating_FEC_with_QUIC_for_Robust_Wireless_Communications) papers, you should check [globecom19-quic-fec](https://github.com/pgOrtiz90/quic-go-fec/tree/globecom19-quic-fec) branch.
+The code on this branch is under development. If you want to see the code used for [IFIP Networking 2019](https://www.researchgate.net/publication/332802775_Poster_rQUIC_Integrating_FEC_with_QUIC_for_Robust_Wireless_Communications) and [IEEE GLOBECOM 2019](https://www.researchgate.net/publication/335096281_rQUIC_Integrating_FEC_with_QUIC_for_Robust_Wireless_Communications) papers, you should check [globecom19-quic-fec](https://github.com/Rika486/quic-go-fec/tree/globecom19-quic-fec) branch.
 
 # A QUIC implementation in pure Go
 
 <img src="docs/quic.png" width=303 height=124>
 
-[![Godoc Reference](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/lucas-clemente/quic-go)
+[![Godoc Reference](https://img.shields.io/badge/godoc-reference-blue.svg?style=flat-square)](https://godoc.org/github.com/Rika486/quic-go-fec)
 [![Travis Build Status](https://img.shields.io/travis/lucas-clemente/quic-go/master.svg?style=flat-square&label=Travis+build)](https://travis-ci.org/lucas-clemente/quic-go)
 [![CircleCI Build Status](https://img.shields.io/circleci/project/github/lucas-clemente/quic-go.svg?style=flat-square&label=CircleCI+build)](https://circleci.com/gh/lucas-clemente/quic-go)
 [![Windows Build Status](https://img.shields.io/appveyor/ci/lucas-clemente/quic-go/master.svg?style=flat-square&label=windows+build)](https://ci.appveyor.com/project/lucas-clemente/quic-go/branch/master)
@@ -26,7 +26,7 @@ quic-go is an implementation of the [QUIC](https://en.wikipedia.org/wiki/QUIC) p
 
 Since quic-go is under active development, there's no guarantee that two builds of different commits are interoperable. The QUIC version used in the *master* branch is just a placeholder, and should not be considered stable.
 
-If you want to use quic-go as a library in other projects, please consider using a [tagged release](https://github.com/lucas-clemente/quic-go/releases). These releases expose [experimental QUIC versions](https://github.com/quicwg/base-drafts/wiki/QUIC-Versions), which are guaranteed to be stable.
+If you want to use quic-go as a library in other projects, please consider using a [tagged release](https://github.com/Rika486/quic-go-fec/releases). These releases expose [experimental QUIC versions](https://github.com/quicwg/base-drafts/wiki/QUIC-Versions), which are guaranteed to be stable.
 
 ## Guides
 
@@ -63,4 +63,4 @@ http.Client{
 
 ## Contributing
 
-We are always happy to welcome new contributors! We have a number of self-contained issues that are suitable for first-time contributors, they are tagged with [help wanted](https://github.com/lucas-clemente/quic-go/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). If you have any questions, please feel free to reach out by opening an issue or leaving a comment.
+We are always happy to welcome new contributors! We have a number of self-contained issues that are suitable for first-time contributors, they are tagged with [help wanted](https://github.com/Rika486/quic-go-fec/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). If you have any questions, please feel free to reach out by opening an issue or leaving a comment.

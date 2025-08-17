@@ -5,7 +5,7 @@ package rencoder
 import (
 	//"fmt"
 	"sync"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 )
 
 type residualLoss struct {

@@ -3,9 +3,9 @@ package rdecoder
 import (
 	"fmt"
 	"strings"
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/schemes"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/schemes"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
 )
 
 type Decoder struct {

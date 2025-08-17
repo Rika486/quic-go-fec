@@ -18,13 +18,13 @@ import (
 
 	_ "net/http/pprof"
 
-	"github.com/lucas-clemente/quic-go"
-	"github.com/lucas-clemente/quic-go/http3"
-	"github.com/lucas-clemente/quic-go/internal/testdata"
-	"github.com/lucas-clemente/quic-go/internal/utils"
-	"github.com/lucas-clemente/quic-go/logging"
-	"github.com/lucas-clemente/quic-go/qlog"
-	"github.com/lucas-clemente/quic-go/quictrace"
+	"github.com/Rika486/quic-go-fec"
+	"github.com/Rika486/quic-go-fec/http3"
+	"github.com/Rika486/quic-go-fec/internal/testdata"
+	"github.com/Rika486/quic-go-fec/internal/utils"
+	"github.com/Rika486/quic-go-fec/logging"
+	"github.com/Rika486/quic-go-fec/qlog"
+	"github.com/Rika486/quic-go-fec/quictrace"
 )
 
 type binds []string

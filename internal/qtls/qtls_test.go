@@ -8,7 +8,7 @@ import (
 	"net"
 	"unsafe"
 
-	mocktls "github.com/lucas-clemente/quic-go/internal/mocks/tls"
+	mocktls "github.com/Rika486/quic-go-fec/internal/mocks/tls"
 
 	"github.com/marten-seemann/qtls"
 

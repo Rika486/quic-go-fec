@@ -12,9 +12,9 @@ import (
 	"time"
 
 	"github.com/golang/mock/gomock"
-	quic "github.com/lucas-clemente/quic-go"
-	mockquic "github.com/lucas-clemente/quic-go/internal/mocks/quic"
-	"github.com/lucas-clemente/quic-go/internal/utils"
+	quic "github.com/Rika486/quic-go-fec"
+	mockquic "github.com/Rika486/quic-go-fec/internal/mocks/quic"
+	"github.com/Rika486/quic-go-fec/internal/utils"
 	"github.com/marten-seemann/qpack"
 
 	. "github.com/onsi/ginkgo"

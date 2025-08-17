@@ -3,7 +3,7 @@ package http3
 import (
 	"fmt"
 
-	quic "github.com/lucas-clemente/quic-go"
+	quic "github.com/Rika486/quic-go-fec"
 )
 
 type errorCode quic.ErrorCode

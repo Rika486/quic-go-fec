@@ -4,7 +4,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/lucas-clemente/quic-go/internal/protocol"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
 )
 
 // Bandwidth of a connection

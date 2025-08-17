@@ -3,8 +3,8 @@ package qlog
 import (
 	"fmt"
 
-	"github.com/lucas-clemente/quic-go/internal/wire"
-	"github.com/lucas-clemente/quic-go/logging"
+	"github.com/Rika486/quic-go-fec/internal/wire"
+	"github.com/Rika486/quic-go-fec/logging"
 
 	"github.com/francoispqt/gojay"
 )

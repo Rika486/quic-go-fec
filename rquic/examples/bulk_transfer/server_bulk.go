@@ -15,11 +15,11 @@ import (
 	"os"
 	"time"
 
-	quic "github.com/lucas-clemente/quic-go"
-	"github.com/lucas-clemente/quic-go/internal/protocol"
-	"github.com/lucas-clemente/quic-go/rquic"
-	"github.com/lucas-clemente/quic-go/rquic/rLogger"
-	"github.com/lucas-clemente/quic-go/internal/utils"
+	quic "github.com/Rika486/quic-go-fec"
+	"github.com/Rika486/quic-go-fec/internal/protocol"
+	"github.com/Rika486/quic-go-fec/rquic"
+	"github.com/Rika486/quic-go-fec/rquic/rLogger"
+	"github.com/Rika486/quic-go-fec/internal/utils"
 )
 
 func main() {
